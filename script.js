@@ -1,4 +1,4 @@
-// Study Planner — script.js
+// Study Planner HEHEHE — script.js
 // Simple SPA-style app, stores tasks in localStorage
 
 document.addEventListener("DOMContentLoaded", () => {
